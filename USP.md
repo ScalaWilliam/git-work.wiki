@@ -8,7 +8,7 @@
 * Targeting Git
 * Do one thing and do it well
 * Requirements MUST be clear
-
+* Client has to take responsibility
 * Work = interview
 
 # Competition
@@ -18,7 +18,8 @@ Questions to ask:
 
 ## Codemill
 * Closest competition to Git Work
-* Doesn't list jobs openly
+* Doesn't list jobs openly on homepage
+* Uses 'Claims', I think Clients should issue claims.
 * Suffers from scope creep with complex dashboards
 * Link with PRs - is it necessary?
 
