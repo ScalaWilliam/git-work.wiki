@@ -9,6 +9,8 @@
 * Do one thing and do it well
 * Requirements MUST be clear
 
+* Work = interview
+
 # Competition
 
 Questions to ask:
@@ -33,3 +35,4 @@ Questions to ask:
 * Generally just a huge system that does not try to involve a technical architect
 * Difficult to choose from many quotes, have to do a sort of waterfall tender style
 * Does not accommodate well for changing requirements
+* Interviews
